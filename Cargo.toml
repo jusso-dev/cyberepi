@@ -55,13 +55,13 @@ tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"
 axum = { version = "0.8", features = ["ws", "macros", "json"] }
 tower-http = { version = "0.6", features = ["cors", "trace", "limit"] }
 async-nats = "0.50"
-sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "chrono", "json", "migrate", "macros", "derive"] }
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "chrono", "json", "migrate", "macros", "derive"] }
 prometheus = "0.14"
 argon2 = "0.5"
 password-hash = "0.5"
 rand_core = { version = "0.6", features = ["std"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 futures-util = "0.3"
 tokio-stream = "0.1"
